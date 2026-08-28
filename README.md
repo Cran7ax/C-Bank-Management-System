@@ -76,8 +76,8 @@ the `main()` function providing the interactive menu.
 ### 1. Clone the repository
 
 ``` bash
-git clone <your-repository-url>
-cd <your-repository-folder>
+git clone https://github.com/Cran7ax/C-Bank-Management-System.git
+cd C-Bank-Management-System
 ```
 
 ### 2. Compile
