@@ -1,169 +1,63 @@
+<div align="center">
+
 # C++ Bank Management System
 
-A beginner-level console-based Bank Management System built in C++ from
-scratch as an extension of a basic C++ practical.
+A console-based banking simulator written from scratch in pure C++ over two days.
 
-## About
+`C++` · `CLI` · `Standard Library Only` · `0% AI`
 
-This project originally started as a simple C++ practical with only
-basic account operations such as creating an account, depositing money,
-and withdrawing money.
+</div>
 
-After being encouraged by my HOD to explore the practical further, I
-expanded it into a larger mini project over the course of two days.
+---
 
-The project was written independently using my understanding of C++
-programming, logic, debugging, and code review.
+This started as a basic C++ college practical—just creating an account, depositing money, and withdrawing it. After my HOD nudged me to push it further, I spent two days turning it into a full console mini-project.
 
-**No AI, LLMs, internet resources, or copied implementations were used
-while building it.**
+Everything here was written solo using only the C++ standard library (`iostream`, `string`, `cctype`). No AI, no copied code, just my own logic and debugging. Obviously not real banking software—just a deliberate challenge to build something end-to-end without training wheels.
 
-> This is a learning project, not production-ready banking software.
+### What it does
 
-## Features
+- **Account setup:** Stores holder details, gender, currency choice, email validation, and a 4-digit or 6-digit PIN.
+- **Account types:** Supports Current (`0.0%`), Savings (`3.8%`), and Fixed Deposit (`6.7%`) accounts with type-based account number generation.
+- **Transactions:** Handles initial deposits, deposits, withdrawals with insufficient-balance checks, balance queries, and full account summaries.
+- **Auth & recovery:** PIN authentication for account actions, plus built-in PIN and email reset flows.
 
--   Create a bank account
--   Store account holder details
--   Gender selection
--   Email validation
--   Account PIN setup
--   4-digit and 6-digit PIN options
--   Account number generation based on account type
--   Savings Account
--   Current Account
--   Fixed Deposit Account
--   Interest-rate information
--   Currency selection
--   Initial account deposit
--   Deposit money
--   Withdraw money
--   Insufficient-balance check
--   View account balance
--   View account details
--   Account authentication
--   PIN reset
--   Email reset
+### Run it locally
 
-## Account Types
-
-  Account Type      Interest Rate
-  --------------- ---------------
-  Current                    0.0%
-  Savings                    3.8%
-  Fixed Deposit              6.7%
-
-These values are part of the project's current implementation and are
-intended for demonstration purposes.
-
-## Tech Stack
-
--   **Language:** C++
--   **Application type:** Console application
--   **Libraries:** `iostream`, `string`, `cctype`
-
-## Project Structure
-
-``` text
-.
-└── BankManagementSystem.cpp
-```
-
-The main functionality is organized inside a `Bank_Account` class, with
-the `main()` function providing the interactive menu.
-
-## Running the Project
-
-### 1. Clone the repository
-
-``` bash
-git clone https://github.com/Cran7ax/C-Bank-Management-System.git
+```bash
+git clone [https://github.com/Cran7ax/C-Bank-Management-System.git](https://github.com/Cran7ax/C-Bank-Management-System.git)
 cd C-Bank-Management-System
-```
 
-### 2. Compile
-
-Using g++:
-
-``` bash
 g++ BankManagementSystem.cpp -o bank
+./bank        # Windows: bank.exe
 ```
 
-### 3. Run
+<details>
+<summary><strong>Structure, rates & limitations</strong></summary>
 
-``` bash
-./bank
-```
+Everything lives in `BankManagementSystem.cpp`, organized around a `Bank_Account` class driven by an interactive `main()` menu loop.
 
-On Windows, the generated executable can be run as:
+| Account Type | Demo Interest Rate |
+|---|---|
+| Current | 0.0% |
+| Savings | 3.8% |
+| Fixed Deposit | 6.7% |
 
-``` text
-bank.exe
-```
+**Current limitations (by design for v1):**
+- Manages a single `Bank_Account` object in memory—no file or database persistence yet.
+- Account numbers are demonstration values rather than globally unique IDs.
+- Credentials sit in memory and input validation is kept lightweight.
 
-## What I Learned
+</details>
 
-This project helped me practice more than just C++ syntax.
+### Still on the list
 
-I worked on:
+- Multiple accounts with unique account-number generation
+- File or database persistence so data survives restarts
+- Transaction history, account-to-account transfers, and account deletion
+- Stricter input validation and cleaner OOP separation 👀
 
--   Object-oriented programming
--   Designing functions around specific responsibilities
--   Managing application state
--   Conditional logic and control flow
--   Input validation
--   Authentication flows
--   Handling different user actions
--   Debugging my own implementation
--   Expanding a small requirement into a larger application
--   Reviewing and improving code without relying on generated solutions
+---
 
-## Limitations
-
-This project was created as a learning exercise, so it has several
-limitations.
-
-Some examples include:
-
--   The current program manages a single `Bank_Account` object.
--   Account numbers are demonstration values rather than a persistent
-    unique-account system.
--   Credentials are stored directly in memory.
--   Input validation is not comprehensive.
--   The program does not use file or database persistence.
--   It is not designed for real financial transactions or
-    security-sensitive use.
-
-These limitations are intentional documentation of the project's current
-stage rather than claims of production readiness.
-
-## Future Improvements
-
-Possible improvements for a future version include:
-
--   Support for multiple accounts
--   Unique account-number generation
--   File/database persistence
--   Stronger input validation
--   Better error handling
--   Improved authentication and credential security
--   Transaction history
--   Money-transfer functionality
--   Account deletion
--   Cleaner separation of responsibilities
--   More robust object-oriented architecture
-
-## Project Background
-
-This repository represents one of my early C++ projects and documents my
-progression from completing a basic practical to independently building
-a larger console application.
-
-The goal was not to create a real banking platform. The goal was to
-challenge myself to take a small problem and keep extending it using my
-own understanding of programming.
-
-Built in **2 days** as a C++ learning project.
-
-------------------------------------------------------------------------
-
-**Author:** Dev Parmar
+<div align="center">
+  <sub>Built in 2 days by Dev Parmar · 100% hand-written C++, questionable real-world banking security 🥀</sub>
+</div>
